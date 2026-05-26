@@ -1,0 +1,42 @@
+{
+  "name": "@lb1192176991/video-analysis-mcp",
+  "version": "1.0.0",
+  "description": "MCP server for video analysis: key frame extraction, scene detection, Whisper transcription, metadata — all local GPU accelerated",
+  "type": "module",
+  "main": "build/index.js",
+  "bin": {
+    "video-analysis-mcp": "build/index.js"
+  },
+  "files": [
+    "build/",
+    "README.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node build/index.js",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": ["mcp", "video", "analysis", "whisper", "ffmpeg", "scene-detection", "video-analysis"],
+  "author": "Bobo",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lb1192176991-lab/video-analysis-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/lb1192176991-lab/video-analysis-mcp/issues"
+  },
+  "homepage": "https://github.com/lb1192176991-lab/video-analysis-mcp#readme",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0"
+  },
+  "devDependencies": {
+    "@types/node": "^25.9.1",
+    "tsx": "^4.19.0",
+    "typescript": "^6.0.3"
+  }
+}

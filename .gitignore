@@ -1,0 +1,9 @@
+node_modules/
+build/
+work/
+*.wav
+*.mp4
+*.jpg
+download_*
+frames_*
+.DS_Store
